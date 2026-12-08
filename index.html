@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cybersecurity portfolio of Jeyaraj Samirthan: projects, skills and certifications.">
+<meta property="og:title" content="Jeyaraj Samirthan | Cybersecurity Portfolio">
+<meta property="og:description" content="SOC, IT risk and digital forensics. Open to internships.">
+<meta property="og:type" content="website">
+<style>body{margin:0}</style>
+<title>Jeyaraj Samirthan Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of ruled sections, label-and-detail rows */
+:root{--bg:#fff;--fg:#0c1116;--muted:#52606d;--line:#d5e3ee;--soft:#eef6fc;--accent:#1670a8;
+--head:'Space Grotesk',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d141b;--fg:#e8eef4;--muted:#9fb0bf;--line:#243442;--soft:#142230;--accent:#7cc4f0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d141b;--fg:#e8eef4;--muted:#9fb0bf;--line:#243442;--soft:#142230;--accent:#7cc4f0;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+.wrap{max-width:880px;margin:auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--accent)}a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}nav a{text-decoration:none}
+header{padding-block:56px 40px}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.3rem,8vw,4rem);letter-spacing:-.02em}
+.role{font:500 1.15rem var(--head);color:var(--accent);margin:12px 0}
+p{margin:0 0 12px;max-width:65ch}
+section{border-top:1px solid var(--line);padding-block:36px}
+h2{font-size:1.5rem;margin-bottom:20px}h3{font-size:1.1rem}
+.stats{display:flex;flex-wrap:wrap;gap:16px 48px;margin:0 0 16px;padding:0;list-style:none}
+.stats b{display:block;font:700 2rem var(--head);color:var(--accent)}
+.proj,.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 24px;padding-block:18px}
+.proj+.proj,.row+.row{border-top:1px dashed var(--line)}
+.status{font:12px var(--mono);color:var(--muted)}
+.tags{align-self:start;display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.tags li{background:var(--soft);padding:2px 10px;border-radius:3px;font:13px var(--mono)}
+.row ul:not(.tags){margin:0;padding-left:18px}
+.hash{background:var(--soft);padding:18px;margin-top:16px}
+.hash label{display:block;font-weight:600;margin-bottom:8px}
+.hash input{box-sizing:border-box;width:100%;padding:9px;font:14px var(--mono);background:var(--bg);color:var(--fg);border:1px solid var(--line)}
+.hash output{display:block;margin-top:10px;font:13px var(--mono);overflow-wrap:anywhere}
+header{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px 32px;align-items:center}
+.radar{width:100%;max-width:260px;fill:none;stroke:var(--accent);stroke-width:1.5}
+.sweep{transform-origin:130px 130px;animation:spin 6s linear infinite}
+.blip{fill:var(--accent);stroke:none;animation:blink 3s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{50%{opacity:.25}}
+.term{grid-column:1/-1;background:#0a1118;color:#d6e6f2;border:1px solid #243442;border-radius:8px;font:13px/1.8 var(--mono);overflow:hidden}
+.term div{padding:6px 14px;border-bottom:1px solid #243442;color:#8ea3b5}
+.term pre{margin:0;padding:12px 14px;white-space:pre-wrap;font:inherit}.term b{color:#7cc4f0;font-weight:500}
+.ico{display:block;width:44px;height:44px;margin-bottom:10px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.flow{width:100%;min-width:560px;fill:none;stroke:var(--accent);stroke-width:1.5}
+.flow text{fill:var(--fg);stroke:none;font:13px var(--mono);text-anchor:middle}
+.scroll{overflow-x:auto}
+.gh:empty{display:none}
+@media(prefers-reduced-motion:reduce){.sweep,.blip{animation:none}}
+@media(max-width:620px){header{grid-template-columns:1fr}.radar{max-width:180px}.proj,.row{grid-template-columns:1fr}header{padding-block:36px 28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></nav>
+<header>
+<div>
+<h1>Jeyaraj Samirthan</h1>
+<p class="role">Cybersecurity undergraduate at SLTC · CTF player · Hack The Box · TryHackMe</p>
+<p>I am looking for an internship or entry-level role in cybersecurity. Based in Sri Lanka.</p>
+</div>
+<svg class="radar" viewBox="0 0 260 260" role="img" aria-label="Radar scan around a security shield">
+<circle cx="130" cy="130" r="124" opacity=".25"/><circle cx="130" cy="130" r="92" opacity=".35"/><circle cx="130" cy="130" r="60" opacity=".5"/>
+<path d="M130 6V254M6 130H254" opacity=".2"/>
+<path class="sweep" d="M130 130L130 6A124 124 0 0 1 237 68Z" fill="currentColor" style="fill:var(--accent);fill-opacity:.14;stroke:none"/>
+<path d="M130 88l34 13v27c0 22-15 36-34 44-19-8-34-22-34-44v-27z" style="fill:var(--bg)" stroke-width="2.5"/>
+<rect x="117" y="124" width="26" height="21" rx="3"/><path d="M122 124v-6a8 8 0 0 1 16 0v6M130 132v6"/>
+<circle class="blip" cx="192" cy="76" r="4"/><circle class="blip" cx="58" cy="106" r="3" style="animation-delay:1s"/><circle class="blip" cx="174" cy="204" r="3.5" style="animation-delay:2s"/>
+</svg>
+<div class="term"><div>samirthan@kali: ~</div><pre><b>$</b> whoami
+Jeyaraj Samirthan, cybersecurity undergraduate at SLTC
+<b>$</b> cat focus.txt
+SOC operations | IT risk | digital forensics
+<b>$</b> cat status.txt
+Open to internships and entry-level roles</pre></div>
+</header>
+<section id="about"><h2>About</h2>
+<p>I am a second-year BSc (Hons) in Cybersecurity student at Sri Lanka Technological Campus (SLTC), expecting to graduate in 2029. I build security tools in Python and practise offensive and defensive skills on TryHackMe.</p>
+<ul class="stats"><li><b>Top 20%</b>TryHackMe rank</li><li><b>31</b>rooms completed</li><li><b>6</b>badges</li></ul>
+<p class="status">TryHackMe username: SamVK · member since Sep 2025</p>
+<p>Top tools on TryHackMe: Web, Nmap, Autopsy, Metasploit Framework, Linux, Wireshark and Active Directory.</p></section>
+<section id="projects"><h2>Projects</h2>
+<article class="proj"><div><svg class="ico" viewBox="0 0 44 44" aria-hidden="true"><rect x="12" y="12" width="20" height="20" rx="3"/><circle cx="22" cy="22" r="4"/><path d="M17 12V5M27 12V5M17 39v-7M27 39v-7M12 17H5M12 27H5M39 17h-7M39 27h-7"/></svg><h3>VORDEN AI V2</h3><span class="status">In development</span></div><div><p>A local-first, AI-assisted cybersecurity platform with multi-agent orchestration, approval workflows and audit logging. It reached 144 passing tests at one milestone.</p><ul class="tags"><li>Python</li><li>Ollama</li><li>Qwen2.5-Coder</li><li>SQLite</li><li>Tkinter</li><li>Kali Linux</li></ul></div></article><article class="proj"><div><svg class="ico" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 20a12 12 0 0 1 24 0c0 8 1 12 3 15M15 21a7 7 0 0 1 14 0c0 8 1 13 3 18M22 20c0 10-1 15-4 20M16 27c-1 6-2 9-5 11M9 27v4"/></svg><h3>AEGISSPHERE</h3><span class="status">In development</span></div><div><p>A digital forensics and evidence integrity platform.</p><ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>SHA-256</li></ul></div></article><div class="hash"><p>How evidence integrity works in general:</p><div class="scroll"><svg class="flow" viewBox="0 0 580 72" role="img" aria-label="Collect, hash, store, then verify evidence"><rect x="8" y="12" width="112" height="48" rx="6"/><text x="64" y="41">Collect</text><rect x="156" y="12" width="112" height="48" rx="6"/><text x="212" y="41">Hash</text><rect x="304" y="12" width="112" height="48" rx="6"/><text x="360" y="41">Store</text><rect x="452" y="12" width="112" height="48" rx="6"/><text x="508" y="41">Verify</text><path d="M124 36h28m-7-5l7 5-7 5"/><path d="M272 36h28m-7-5l7 5-7 5"/><path d="M420 36h28m-7-5l7 5-7 5"/></svg></div><label for="h">Try the idea behind evidence integrity: change one character and watch the SHA-256 hash change</label>
+<input id="h" value="Evidence file 001" autocomplete="off"><output id="o" for="h">Hash appears here</output></div>
+<article class="proj"><div><svg class="ico" viewBox="0 0 44 44" aria-hidden="true"><rect x="12" y="4" width="20" height="36" rx="4"/><path d="M19 9h6M17 23l4 4 7-8"/></svg><h3>PASSCASH</h3><span class="status">Planning and building</span></div><div><p>Mobile device security auditing and diagnostics.</p><ul class="tags"><li>Python</li><li>ADB</li></ul></div></article></section><section id="skills"><h2>Skills and tools</h2><div class="row"><h3>Security testing</h3><ul class="tags"><li>Nmap</li><li>Burp Suite</li><li>Nessus</li><li>Metasploit</li></ul></div><div class="row"><h3>Forensics and systems</h3><ul class="tags"><li>Autopsy</li><li>Linux</li><li>Active Directory</li></ul></div><div class="row"><h3>Network analysis</h3><ul class="tags"><li>Wireshark</li><li>TShark</li></ul></div><div class="row"><h3>Malware detection</h3><ul class="tags"><li>YARA</li><li>ClamAV</li></ul></div><div class="row"><h3>Development and platform</h3><ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Kali Linux</li></ul></div></section><section id="certs"><h2>Certifications and training</h2><div class="row"><h3>Studying now</h3><ul><li>CCNA</li><li>CEH v13 short course</li><li>ISC2 Certified in Cybersecurity (CC)</li><li>Communication English</li></ul></div><div class="row"><h3>Certifications and courses</h3><ul><li>Linux Foundation LFEL1007: Automating Supply Chain Security, SBOMs and Signatures (Dec 2026)</li><li>Certified LLM Security Expert, Red Team Leaders (Nov 2026)</li><li>Cisco Networking Basics (Oct 2026)</li><li>CEH v11 training course, Mars Tech (Oct 2025)</li><li>Cisco Introduction to Cybersecurity</li><li>IBM SkillsBuild: Getting Started with Cybersecurity</li><li>Centri: Introduction to Penetration Testing</li><li>Centri: Vulnerability Management Using Nessus</li><li>Hack The Box Academy: Bug Bounty Hunting Process</li><li>OPSWAT: Introduction to Critical Infrastructure Protection</li><li>CodeRed: Cybersecurity for Businesses</li><li>CodeRed: Introduction to Dark Web, Anonymity and Cryptocurrency</li><li>OpenAI Academy: Applied AI Foundations</li></ul></div><div class="row"><h3>Forage job simulations</h3><ul><li>EY Forensic and Integrity Services</li><li>Deloitte Australia Cyber</li><li>Mastercard Cybersecurity</li><li>AIG Shields Up Cybersecurity</li><li>Tata Cybersecurity Analyst</li><li>DLA Piper Global Cyber with Data Privacy</li></ul></div></section><section id="contact"><h2>Contact</h2>
+<p>Contact me about internships and entry-level roles.</p>
+<p>Email: <a href="mailto:samirthanj1130@gmail.com">samirthanj1130@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/j-samirthan-23b23b3a3">linkedin.com/in/j-samirthan-23b23b3a3</a></p>
+<p>Mobile: <a href="tel:+94754936070">+94 75 493 6070</a></p>
+<p>GitHub: <a href="https://github.com/Samirthan">github.com/Samirthan</a></p></section>
+</div>
+<script>
+const i=document.getElementById('h'),o=document.getElementById('o');let n=0;
+async function run(){const t=++n;try{const d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(i.value));
+if(t===n)o.textContent=[...new Uint8Array(d)].map(b=>b.toString(16).padStart(2,'0')).join('')}catch(e){o.textContent='Hashing is not available in this browser.'}}
+i.addEventListener('input',run);run();
+</script>
+</body>
+</html>
